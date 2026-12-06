@@ -147,3 +147,5 @@ Get-ChildItem build\classes\kotlin\main\ua\kpi\comsys\polyglot\kotlin\*.class |
   - checked `IOException` у сигнатурі;
   - валідація records;
   - `null` з репозиторію і `NullPointerException` при `null`-аргументі в Kotlin.
+#   j a v a - k o t l i n - p o l y g l o t - l a b 5  
+ 
